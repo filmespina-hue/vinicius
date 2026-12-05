@@ -1,95 +1,76 @@
 # Referências Estéticas — Pina Filmes
 
-Biblioteca de referências visuais para guiar a linguagem dos nossos filmes.
+Biblioteca de **look**: textura, cor e iluminação que queremos levar para os nossos
+filmes. O foco aqui é a imagem, não o roteiro ou o conceito.
 
 ---
 
-## 01 — "Same locker. Different life every time it opens." — The Plaihouse
+## 01 — Look "Locker" · @theplaihouse
 
-- **Link:** https://www.instagram.com/reel/Dgkv3HhThb_/
-- **Autor:** @theplaihouse — The Plaihouse, estúdio criativo de IA (Barcelona)
-- **Publicado em:** 02/12/2026
-- **Salvo em:** 05/12/2026
-- **Legenda original:** "Same locker. Different life every time it opens. ✨ Four characters, four worlds, one door. Built to show what AI creative direction can actually do."
+![](referencias/01-plaihouse-locker/frame-2-rosa.png)
 
-### Conceito
-Um único armário, uma única porta. A cada vez que ela abre, aparece outro
-personagem num mundo diferente: quatro personagens, quatro universos. Um elemento
-fixo serve de fio condutor para várias "vidas" ou estilos. Foi feito com IA e
-apresentado como vitrine de direção criativa para marcas: campanha, UGC, produto
-e estilo saindo do mesmo sistema criativo.
+- **Fonte:** https://www.instagram.com/reel/Dgkv3HhThb_/ (vídeo gerado por IA, 02/12/2026)
+- **Frames:** `referencias/01-plaihouse-locker/`
+- **Look em uma frase:** luz suave e cremosa, pele quente, pretos levantados e cor
+  dessaturada em tons terrosos. Parece 35mm, não comercial digital.
 
-### Ideias para levar aos nossos filmes
-- **Elemento fixo + transições de mundo:** um objeto ou cenário da marca (porta,
-  balcão, embalagem, vitrine) que se repete, enquanto personagens e ambientes mudam
-  a cada corte. É um jeito de mostrar vários públicos e usos num filme só.
-- **Match cut na abertura da porta:** o corte acontece no gesto. Isso dá ritmo e
-  deixa o vídeo com cara de que vale assistir de novo, o que funciona bem em reels.
-- **Um sistema, várias peças:** a mesma linguagem visual gera vários formatos.
-  Isso conversa direto com pacotes mensais de conteúdo para clientes.
+### Textura
+- **Imagem macia, nada de nitidez digital.** A pele mantém sardas e poros, mas sem
+  dureza nem micro-contraste agressivo.
+- **Altas luzes que "derretem".** O fundo branco estoura de forma suave, sem borda
+  dura, com um leve brilho (bloom) em volta do rosto. Tem cara de filtro de difusão.
+- **Grão fino e orgânico** e acabamento de película, sem ruído digital.
+- **Profundidade de campo rasa a média.** O primeiro plano desfocado nas bordas
+  (toalha, chapéu, lenço) adiciona camadas e textura na frente da lente.
 
-### Frames
-| | | | | |
+### Cor
+- **Temperatura quente.** Os médios puxam para o âmbar/dourado e os brancos ficam
+  creme, nunca branco puro.
+- **Pretos levantados.** As sombras são marrom-escuras e "leitosas", nunca preto
+  absoluto. A sombra mais escura medida fica em torno de `#241c1d`.
+- **Saturação contida.** As cores do cenário são pastéis e terrosas: bege, rosa
+  antigo, terracota, areia. Nada grita.
+- **Pele natural e quente,** sem o laranja do teal & orange.
+- **Unidade:** a cor de cada cenário muda, mas o grade é o mesmo. É isso que segura
+  o look.
+
+**Paletas extraídas dos frames** (do mais claro ao mais escuro):
+
+| Frame | Claro | Médio | Médio-escuro | Sombra |
 |---|---|---|---|---|
-| ![](referencias/01-plaihouse-locker/frame-1-atleta.png) | ![](referencias/01-plaihouse-locker/frame-2-rosa.png) | ![](referencias/01-plaihouse-locker/frame-3-madura.png) | ![](referencias/01-plaihouse-locker/frame-4-verao.png) | ![](referencias/01-plaihouse-locker/frame-5-alternativa.png) |
-| Atleta | Garota rosa | Mulher madura | Verão | Alternativa |
+| Atleta | `#b2a38e` | `#85715d` | `#5a4332` | `#241c1d` |
+| Rosa | `#beaba9` | `#9c8387` | `#77575a` | `#4f333b` |
+| Madura | `#ac8c7f` | `#946457` | `#7d4a3f` | `#2e1614` |
+| Verão | `#b2a69c` | `#968074` | `#745448` | `#362926` |
+| Alternativa | `#b9b0a4` | `#999188` | `#794d53` | `#2a1c24` |
 
-### Decupagem estética
+Repare que até os tons "claros" ficam em torno de 70% de brilho, puxados para o
+quente. E toda sombra tem um pouco de vermelho ou marrom.
 
-**O truque central: a câmera é o espelho.**
-A câmera fica *dentro* do armário, onde estaria o espelhinho da porta. Por isso
-todo mundo olha direto para a lente e faz um gesto íntimo de rotina: comer, passar
-batom, retocar a maquiagem, passar perfume, tirar o fone. O resultado é intimidade
-e olho no olho com quem assiste, sem quebrar a quarta parede de forma forçada.
+### Iluminação
+- **Uma fonte grande e difusa, frontal,** vinda de trás da câmera. Ela envolve o
+  rosto quase sem sombra (razão em torno de 1,5:1 a 2:1).
+- **High-key no fundo:** o corredor atrás do personagem fica 1,5 a 2 stops acima do
+  rosto e estoura em creme.
+- **Queda de luz natural:** as paredes do armário, em primeiro plano, ficam mais
+  escuras e emolduram o rosto claro, como uma vinheta orgânica.
+- **Brilho nos olhos grande e suave,** sem pontos duros.
+- **Motivação:** parece luz natural de corredor ou janela, só que mais quente e
+  "embelezada".
 
-**Enquadramento travado, repetido à risca.**
-- O mesmo plano em todas as cenas: o batente com as aletas de ventilação à
-  esquerda, o rosto centralizado no vão da porta e a porta aberta à direita.
-- Plano médio-próximo (peito para cima) e câmera estática. Só o conteúdo muda.
-- Primeiro plano desfocado nas bordas (toalha, chapéu de palha, lenço), o que dá
-  profundidade e sensação de "espiar" de dentro.
-- Formato horizontal dentro do reel vertical, letterbox: um código de cinema no feed.
-
-**O armário é o personagem.**
-Cada interior é direção de arte pura e conta quem é a pessoa antes dela agir:
-- **Atleta:** bege/cáqui, garrafa de água, toalha verde-limão, chave. Come um cookie.
-- **Rosa:** tudo rosa e lilás, coração de strass, polaroids, espelho redondo,
-  maquiagem. Passa batom.
-- **Madura:** terracota/rosé, rosa seca, lenço, recorte de Vogue, chaves, nécessaire.
-  Pincel de pó.
-- **Verão:** cinza quente/areia, colares de contas, óculos, chapéu de palha. Perfume.
-- **Alternativa:** cinza coberto de adesivos, fita cassete, flanela xadrez, camiseta
-  de banda, piercings. Fone de ouvido.
-
-**Cor e luz.**
-- Luz suave, difusa e frontal, com cara de luz natural de corredor. Fundo branco
-  levemente estourado.
-- Pele quente e natural. Contraste baixo para médio, sem look "comercial plástico".
-- A paleta muda a cada personagem (o interior do armário dita a cor), mas a luz e o
-  grade se mantêm. É isso que dá unidade.
-
-**Produto sem cara de anúncio.**
-Em todos os frames o produto (cookie, batom, pincel, perfume, fone) está na mão, no
-gesto e virado para a câmera. É product placement disfarçado de ritual pessoal.
-
-**Montagem.**
-Corte seco a cada abertura da porta, revelando outro personagem no mesmo plano. Na
-prática são 5 personagens, apesar da legenda dizer quatro.
-
-### Como a Pina pode filmar isso de verdade
-- **Set:** uma porta ou armário cenográfico com o fundo removível. Câmera fixa no
-  lugar do espelho, com lente entre 24 e 35mm, e travada para os cortes casarem.
-- **Luz:** uma fonte grande e difusa atrás da câmera (o "corredor") e o fundo branco
-  passando de exposição.
-- **Direção de arte:** é aqui que está o valor. Um interior por público da marca.
-- **Aplicações:** marcas com vários públicos ou linhas de produto (cosméticos,
-  moda, academias, farmácias, colégios, imobiliárias trocando "armário" por "porta
-  do apartamento").
-- **Variações do dispositivo:** geladeira, porta-malas, gaveta, vitrine, porta
-  de casa: qualquer "moldura" fixa que se abre para vidas diferentes.
-
-### Onde aplicar
-- Tipo de projeto (publicitário / institucional / documental):
-- Clientes ou leads em que caberia:
+### Receita para reproduzir na Pina
+- **Captura:** log/raw, lentes vintage ou de baixo contraste, filtro de difusão
+  leve (Black Pro-Mist ou Glimmerglass 1/8 a 1/4), abertura entre f/2 e f/2.8.
+- **Luz:** um softbox grande ou um tecido rebatido logo atrás da câmera, com
+  temperatura em torno de 3800K a 4300K e a câmera em 5600K para esquentar. Fundo
+  com luz própria, superexposto.
+- **Grade:**
+  1. Levantar os pretos (lift) e empurrar as sombras para o marrom/vermelho.
+  2. Comprimir as altas com roll-off suave, para que nada vire branco puro.
+  3. Esquentar médios e altas, puxando para o creme/âmbar.
+  4. Baixar a saturação geral em 15 a 25% e proteger o tom de pele.
+  5. Grão fino, halation leve e um bloom sutil nas altas.
+  6. Como atalho, partir de uma emulação tipo Kodak Portra 400 (Dehancer ou
+     FilmConvert) e ajustar.
 
 ---
